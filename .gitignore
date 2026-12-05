@@ -1,0 +1,8 @@
+# Arquivos em texto claro e segredos — NUNCA commitar
+private/
+*.key
+*.env
+.password
+__pycache__/
+*.pyc
+.DS_Store
